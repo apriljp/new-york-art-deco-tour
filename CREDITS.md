@@ -29,6 +29,8 @@ Each name links to a designation report, preservation record or site history. Da
 | 19 | [Brooklyn Central Library](https://www.bklynlibrary.org/locations/central/history) | 1941 | Alfred Morton Githens and Francis Keally |
 | 20 | [Bronx County Courthouse](https://www.nyc.gov/site/dcas/business/dcasmanagedbuildings/bronx-mario-merola-building.page) · [City report](https://s-media.nyc.gov/agencies/lpc/lp/0928.pdf) | 1934 | Max Hausle and Joseph H. Freedlander |
 
+See also [Brooklyn Central Library’s inscriptions](https://www.bklynlibrary.org/locations/central/inscriptions).
+
 ## Map and skyline
 
 The City of New York provides [borough boundaries](https://data.cityofnewyork.us/d/gthc-hcne), [street centerlines](https://data.cityofnewyork.us/d/inkn-q76z), [parks](https://data.cityofnewyork.us/d/enfh-gkve), [building footprints and roof heights](https://data.cityofnewyork.us/d/5zhs-2jue) and [PLUTO tax lots](https://data.cityofnewyork.us/d/64uk-42ks) through NYC Open Data. The tour simplifies these shapes and uses selected buildings for the skyline. Pin locations are approximate. [NYC Open Data terms](https://opendata.cityofnewyork.us/overview/#termsofuse)
@@ -41,6 +43,6 @@ The map, navigation and Three.js street scenes build on the [Los Angeles](https:
 
 - **Outdoor light** · [Kloofendal](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky), [Qwantani Dusk 2](https://polyhaven.com/a/qwantani_dusk_2_puresky), [Qwantani Moonrise](https://polyhaven.com/a/qwantani_moonrise_puresky) and [Qwantani Sunset](https://polyhaven.com/a/qwantani_sunset_puresky) in the lighting bundle.
 - **Interior views** · [Entrance Hall](https://polyhaven.com/a/entrance_hall), [Anniversary Lounge](https://polyhaven.com/a/anniversary_lounge), [Poly Haven Studio](https://polyhaven.com/a/poly_haven_studio) and [Cinema Lobby](https://polyhaven.com/a/cinema_lobby).
-- **Color, normal and roughness maps** · [Asphalt 01](https://polyhaven.com/a/asphalt_01), [Beige Wall 002](https://polyhaven.com/a/beige_wall_002) and [Concrete Wall 005](https://polyhaven.com/a/concrete_wall_005).
+- **Color, normal and roughness maps** · [Asphalt 01](https://polyhaven.com/a/asphalt_01), [Brick Wall 001](https://polyhaven.com/a/brick_wall_001), [Beige Wall 002](https://polyhaven.com/a/beige_wall_002) and [Concrete Wall 005](https://polyhaven.com/a/concrete_wall_005).
 
 [Third-party notices](LICENSES.txt) cover Three.js, Mapbox Earcut, Helvetiker lettering, Poly Haven materials and NYC Open Data.
