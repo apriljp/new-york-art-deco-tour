@@ -13,6 +13,7 @@ Select a numbered pin or search the directory by name, street, architect or year
 - Drag to orbit, scroll or pinch to zoom, and double-click or double-tap a detail to inspect it.
 - Choose Overview, Street, Detail or Roof. Use Walk to explore at street level, or 360° to circle the building. Compare Day, Sunset, Dusk and Night.
 - Choose **Detail** to see the Chrysler Building’s steel eagle, the clock at 570 Lexington Avenue or the sculpted panel above the entrance to 500 Fifth Avenue.
+- Choose **Roof** at Radio City Music Hall for the rooftop garden or at the Bronx County Courthouse to look into its central courtyard.
 - Use WASD to move, or drag the on-screen joystick in Walk mode on a phone. Press C for a clear view and M for the city map. Outside Walk mode, the arrow keys switch landmarks.
 
 ## New York at night

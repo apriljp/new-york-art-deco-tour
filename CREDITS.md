@@ -31,6 +31,8 @@ Each name links to a designation report, preservation record or site history. Da
 
 See also [Brooklyn Central Library’s inscriptions](https://www.bklynlibrary.org/locations/central/inscriptions).
 
+The roof studies also draw on [New York City’s 2024 aerial imagery](https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer) and [Rockefeller Center’s photographs of Radio Park](https://www.rockefellercenter.com/documents/film-and-photo-opportunities.pdf/#page=22). Roof equipment and planting are approximate.
+
 ## Map and skyline
 
 The City of New York provides [borough boundaries](https://data.cityofnewyork.us/d/gthc-hcne), [street centerlines](https://data.cityofnewyork.us/d/inkn-q76z), [parks](https://data.cityofnewyork.us/d/enfh-gkve), [building footprints and roof heights](https://data.cityofnewyork.us/d/5zhs-2jue) and [PLUTO tax lots](https://data.cityofnewyork.us/d/64uk-42ks) through NYC Open Data. The tour simplifies these shapes and uses selected buildings for the skyline. Pin locations are approximate. [NYC Open Data terms](https://opendata.cityofnewyork.us/overview/#termsofuse)
