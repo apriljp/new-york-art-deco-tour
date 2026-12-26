@@ -39,7 +39,7 @@ The map, navigation and Three.js street scenes build on the [Los Angeles](https:
 
 [Poly Haven](https://polyhaven.com/license) supplied the CC0 assets carried over from the Los Angeles tour. The viewer uses compressed HDR panoramas for illumination, reflections and window views.
 
-- **Outdoor light** · [Kloofendal](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky), [Qwantani Dusk 2](https://polyhaven.com/a/qwantani_dusk_2_puresky), [Qwantani Moonrise](https://polyhaven.com/a/qwantani_moonrise_puresky) and a low-resolution [Qwantani Sunset](https://polyhaven.com/a/qwantani_sunset_puresky) in the lighting bundle.
+- **Outdoor light** · [Kloofendal](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky), [Qwantani Dusk 2](https://polyhaven.com/a/qwantani_dusk_2_puresky), [Qwantani Moonrise](https://polyhaven.com/a/qwantani_moonrise_puresky) and [Qwantani Sunset](https://polyhaven.com/a/qwantani_sunset_puresky) in the lighting bundle.
 - **Interior views** · [Entrance Hall](https://polyhaven.com/a/entrance_hall), [Anniversary Lounge](https://polyhaven.com/a/anniversary_lounge), [Poly Haven Studio](https://polyhaven.com/a/poly_haven_studio) and [Cinema Lobby](https://polyhaven.com/a/cinema_lobby).
 - **Color, normal and roughness maps** · [Asphalt 01](https://polyhaven.com/a/asphalt_01), [Beige Wall 002](https://polyhaven.com/a/beige_wall_002) and [Concrete Wall 005](https://polyhaven.com/a/concrete_wall_005).
 

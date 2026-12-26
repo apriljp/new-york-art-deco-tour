@@ -1,49 +1,85 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0e1928">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b292d">
 <title>New York Art Deco Tour</title><meta name="description" content="Explore 20 New York City Art Deco landmarks in 3D, from the Chrysler Building to the Bronx County Courthouse.">
-<meta property="og:title" content="New York Art Deco Tour"><meta property="og:image" content="https://apriljp.github.io/new-york-art-deco-tour/skyline.jpg">
+<meta property="og:title" content="New York Art Deco Tour"><meta property="og:image" content="https://apriljp.github.io/new-york-art-deco-tour/skyline.jpg?v=avenue3">
 <meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="spire.svg">
-<link rel="stylesheet" href="tour.css"><link rel="preload" href="nyc.json" as="fetch" crossorigin>
-<script src="map.js" defer></script>
+<link rel="stylesheet" href="tour.css?v=avenue3"><link rel="preload" href="nyc.json" as="fetch" crossorigin>
+<script src="map.js?v=avenue3" defer></script>
 </head>
 <body>
-<aside id="side">
- <header><a href="#map" class="brand" aria-label="New York Art Deco Tour home"><img src="spire.svg" width="70" height="62" alt=""><span><strong>New York</strong><small>Art Deco Tour</small></span></a><button class="round" id="info" aria-label="About the tour">i</button><button class="mobile" id="short"><b>▶</b> Film</button></header>
- <button id="watch" aria-label="Watch the night film, 62 seconds"><span class="play">▶</span><span>Watch the film<small>New York at night &nbsp; · &nbsp; 1:02</small></span></button>
- <section id="deck">
-  <div class="line"><h2>Landmarks</h2><span id="count">20</span><button class="mobile close" id="hide" aria-label="Close list">×</button><button id="find" aria-label="Search landmarks"><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg></button></div>
-  <input id="search" type="search" placeholder="Name, street, architect or year" aria-label="Search by name, street, architect or year" hidden>
-  <div id="rows"></div>
- </section>
-</aside>
-<main id="map" aria-label="Landmark map">
- <canvas id="chart" role="img" aria-label="New York City street map"></canvas>
- <div id="pins"></div>
- <nav id="areas" aria-label="Map area"><button data-place="midtown" class="on">Midtown</button><button data-place="downtown">Downtown</button><button data-place="uptown">Uptown</button><button data-place="all">All 20</button></nav>
- <div id="rose"><em>N</em><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="19"/><path d="M2 32h60M32 3v58M16 16l32 32m0-32L16 48" opacity=".55"/><path d="M32 2L26 34l6-4 6 4Z" fill="#f3d49e"/><path d="M32 60l-6-25 6 4 6-4Z" fill="#0e273c"/></svg></div>
- <div id="zoom"><button aria-label="Zoom in">+</button><button aria-label="Zoom out">−</button><button aria-label="Reset map"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9V3H9M15 3H21V9M3 15V21H9M15 21H21V15"/></svg></button></div>
- <span class="hint">Choose a landmark to explore in 3D</span>
- <a class="credit" href="https://github.com/apriljp/new-york-art-deco-tour/blob/main/CREDITS.md" target="_blank" rel="noopener">Map data · NYC Open Data</a>
- <button class="mobile" id="list"><span>☰</span> 20 landmarks</button>
- <button class="mobile round" id="about" aria-label="About">i</button>
- <div id="card" hidden></div>
- <div id="movie"><div class="stamp"><img src="spire.svg" width="118" alt="">New York <span>Art Deco Tour</span></div><div class="goldrule"></div><span id="trail"></span><strong id="title"></strong><small id="location"></small></div>
- <div id="cursor"><svg width="52" height="52" viewBox="0 0 40 40"><path d="M4 3l27 17-13 1-8 10Z" fill="#fff6e4" stroke="#102231" stroke-width="1.6" stroke-linejoin="round"/></svg></div><div id="rip"></div>
-</main>
-<section id="viewer" hidden aria-label="Explore in 3D">
- <canvas id="gl" tabindex="0" aria-label="Drag to orbit. Pinch or scroll to zoom. Double tap to inspect. W A S D to move, Q E to descend and rise."></canvas>
- <div id="preview" hidden><img id="still" alt=""><span id="loading">Opening 3D view…</span></div>
- <button id="back">‹ <span>Map</span></button>
- <div id="weather"><button id="light" title="Change time of day">☾ &nbsp;Night</button><button id="wet" title="Change pavement" aria-pressed="true">Wet street</button><button id="spin" title="Auto orbit" aria-pressed="false">↻ &nbsp;Orbit</button></div>
- <div id="identity"><small id="context"></small><h1 id="name"></h1><div id="address"></div></div>
- <div id="rail"><button id="prev" aria-label="Previous landmark">‹</button><div id="angles"><button data-view="overview" class="on">Full view</button><button data-view="street">Street</button><button data-view="detail">Detail</button><button data-view="roof">Aerial</button></div><button id="next" aria-label="Next landmark">›</button></div>
- <button id="details" class="round" aria-label="Landmark details">i</button>
- <div id="guide">Drag to orbit &nbsp; · &nbsp; Scroll to zoom &nbsp; · &nbsp; Double-click to inspect &nbsp; · &nbsp; WASD to walk</div>
+<header>
+<button id="brand" aria-label="New York Art Deco Tour · Open city map"><svg viewBox="0 0 42 46" fill="none" stroke="currentColor" stroke-width="1.55"><path d="M2 42h38M5 39V24l5-2v17m0-17v-7l5-2v26m0-26V8l6-5 6 5v31m0-26 5 2v24m0-17 5 2v15M18 39V11l3-3 3 3v28M21 14v25"/></svg><span><b>New York</b> Art Deco Tour</span></button>
+<nav><button id="maptab" data-ico="map">City map</button><button id="modeltab" data-ico="cube">Explore 3D</button><button id="watch" aria-label="Watch tour" title="Watch the eight-stop film" data-ico="play"><span>Watch tour</span></button></nav>
+<div id="right"><button id="sheet" hidden>Details</button><button id="browse" data-ico="grid"><span>All 20 landmarks</span></button><button id="info" aria-label="About this tour">i</button></div>
+</header>
+<main>
+<aside id="panel">
+<section id="detail" hidden>
+<div id="scroll">
+<button id="mini" aria-label="Expand map"><canvas id="inset"></canvas><span data-ico="expand">City map</span></button>
+<div id="story">
+<div id="meta" class="eyebrow"></div><h1 id="name"></h1>
+<div id="streetline" data-ico="pin"><a target="_blank" id="route" title="Get directions" rel="noopener"><span id="address"></span></a></div>
+<p id="copy"></p>
+<button id="reference" aria-label="Enlarge dusk rendering"><img id="photo" alt=""><span>Dusk view<i data-ico="expand"></i></span></button>
+<div class="links"><a id="earth" target="_blank" rel="noopener">Google Earth<i data-ico="out"></i></a><a id="pano" target="_blank" rel="noopener">Street View<i data-ico="out"></i></a><a id="history" target="_blank" rel="noopener">History<i data-ico="out"></i></a></div>
+</div></div>
+<div id="pager"><button id="prev" data-ico="prev" aria-label="Previous building"></button><button aria-label="Browse buildings" id="counter" data-ico="grid"><span id="count"></span></button><button id="next" data-ico="next" aria-label="Next building"></button></div>
 </section>
-<dialog id="notes"><button class="close" aria-label="Close">×</button><div id="copy"></div></dialog>
-<dialog id="theatre"><button class="close" aria-label="Close film">×</button><video controls playsinline muted preload="none" poster="skyline.jpg" src="tour.mp4" aria-label="New York Art Deco Tour silent night film"></video><div><a href="tour.mp4" download="New-York-Art-Deco-Tour.mp4">Download film ↓</a><button id="jump">Explore in 3D →</button></div></dialog>
-<noscript>Enable JavaScript to load the map or <a href="tour.mp4">watch the silent New York film</a>.</noscript>
+<section id="directory" hidden>
+<div><h2>Buildings</h2><button id="closeList" data-ico="close" aria-label="Close list"></button></div>
+<label id="find" data-ico="search"><input id="query" placeholder="Search by name or area" type="search" aria-label="Search buildings"></label>
+<div id="rows"></div></section>
+<button id="drawer" data-ico="grid" hidden>Browse 20 landmarks</button>
+</aside>
+<section id="view">
+<canvas id="gl" hidden tabindex="0" aria-label="Interactive 3D exterior. Drag to orbit, scroll to zoom, double-click to inspect."></canvas>
+<canvas id="flat" hidden aria-label="New York building map"></canvas>
+<img id="preview" hidden alt=""><div id="fallback" hidden></div>
+<svg id="stems" hidden></svg><div id="pinlayer" hidden></div>
+<div class="float" id="light" hidden><button class="on" id="day" data-ico="sun">Day</button><button id="sunset" data-ico="sunset">Sunset</button><button id="night" data-ico="moon">Dusk</button><button id="late">Night</button></div>
+<button id="film" hidden title="Play a short film of this landmark" data-ico="play">Film</button>
+<div class="float" id="districts" hidden><button data-map="midtown">Midtown</button><button data-map="downtown">Downtown</button><button data-map="uptown">Uptown</button><button data-map="all">All 20</button></div>
+<div id="tools">
+<div class="tools"><button data-ico="expand" id="full" title="Full screen"></button><button id="urban" data-ico="city" title="Show or hide surroundings"></button></div>
+<div class="tools"><button data-ico="plus" id="plus" title="Zoom in"></button><button data-ico="minus" id="minus" title="Zoom out"></button><button id="reset" data-ico="reset" title="Reset view"></button></div>
+<div class="tools" id="lensTools"><button data-ico="rain" id="rain" title="Toggle wet pavement"></button><button data-ico="camera" id="clean" title="Hide controls for a clear view (C)"></button><button id="motion" data-ico="pause" title="Pause traffic"></button></div>
+</div>
+<button id="stick" aria-label="Drag to walk" hidden><span></span></button>
+<div id="marquee"><button id="backOne" aria-label="Previous landmark" data-ico="prev"></button><div><small id="overline"></small><strong id="mastName"></strong></div><button id="aheadOne" aria-label="Next landmark" data-ico="next"></button></div>
+<div id="lower" hidden>
+<div id="hint">Drag to orbit · Scroll to zoom · Double-click a detail</div>
+<div class="float" id="views"><button data-pose="overview">Overview</button><button data-pose="street">Street</button><button data-pose="detail">Detail</button><button data-pose="roof">Roof</button><button id="portal" data-pose="portal" hidden>Entrance</button><button id="walk" title="Walk at street level" data-ico="walk">Walk</button><button id="spin" data-ico="spin">360°</button></div>
+</div>
+<div id="legend" hidden>Gold numbers mark the 20 landmarks</div>
+<div id="label3d" hidden>Interpretive 3D model</div>
+</section>
+</main>
+<div role="status" id="loading" hidden></div>
+<dialog id="tour" aria-labelledby="movie-title">
+<div class="filmhead"><h2 id="movie-title">New York at Night</h2><button class="dismiss" aria-label="Close tour">×</button></div>
+<video playsinline muted controls preload="none" id="movie" src="tour.mp4?v=avenue3" data-poster="skyline.jpg?v=avenue3" aria-label="Eight-stop silent architectural tour"></video>
+<div class="chapters">
+<button data-place="1" data-start="0.0">Chrysler</button>
+<button data-place="3" data-start="7.75">Radio City</button>
+<button data-place="4" data-start="15.5">30 Rock</button>
+<button data-place="5" data-start="23.25">American Radiator</button>
+<button data-place="10" data-start="31.0">New Yorker</button>
+<button data-place="11" data-start="38.75">70 Pine</button>
+<button data-place="19" data-start="46.5">Brooklyn Library</button>
+<button data-place="2" data-start="54.25">Empire State</button>
+</div>
+<footer><span>Unreal Engine &amp; Three.js &nbsp;·&nbsp; 8 landmarks &nbsp;·&nbsp; 1 min 02 sec</span><button id="visit">Explore in 3D</button></footer>
+</dialog>
+<dialog id="photoBox"><button class="round" data-ico="close" aria-label="Close"></button><img id="photoBig" alt=""><div id="caption"></div></dialog>
+<dialog id="about"><button class="round" data-ico="close" aria-label="Close"></button><h2>New York Art Deco Tour</h2>
+<p>Choose a numbered pin or search all 20 landmarks in Manhattan, Brooklyn and the Bronx. Open a building to share its link.</p>
+<p>Drag to orbit. Scroll or pinch to zoom. Double-click or double-tap an architectural detail to move closer. Walk lets you look around at street level using the on-screen joystick or WASD.</p>
+<p>Press the left and right arrows to switch buildings, M to open the map, C to hide the controls or Escape to return. The Film button moves the camera around one building. Watch tour plays the silent eight-stop film.</p>
+<p>These 3D interpretations draw on architectural records and photographs. Some ornament, proportions and surrounding buildings are approximate. Street View and Google Earth open real imagery.</p>
+<p>Map and building footprints from NYC Open Data. Lighting and surface materials from Poly Haven. <a href="CREDITS.md" target="_blank" rel="noopener">References and credits</a> · <a href="source.zip" download>Source files</a> · <a href="tour.mp4?v=avenue3" download="New-York-Art-Deco-Tour.mp4">Download film</a></p></dialog>
+<noscript>Please enable JavaScript to explore the map or <a href="tour.mp4?v=avenue3">watch the silent film</a>.</noscript>
 </body></html>

@@ -11,12 +11,16 @@ Take a closer look at the [Chrysler Building’s crown](https://apriljp.github.i
 Select a numbered pin or search the directory by name, street, architect or year. The address bar updates with a link to the current landmark.
 
 - Drag to orbit, scroll or pinch to zoom, and double-click or double-tap a detail to inspect it.
-- Switch between Full view, Street, Detail and Aerial. Try the same view at night, dusk and in daylight.
-- Use WASD to move, Q and E to descend and rise, the arrow keys to switch landmarks and Escape to return to the map.
+- Choose Overview, Street, Detail or Roof. Use Walk to explore at street level, or 360° to circle the building. Compare Day, Sunset, Dusk and Night.
+- Use WASD to move, or drag the on-screen joystick in Walk mode on a phone. Press C for a clear view and M for the city map. Outside Walk mode, the arrow keys switch landmarks.
 
 ## New York at night
 
+Choose **Film** inside Explore 3D for a short camera move at any of the 20 landmarks. **Watch tour** plays the full film.
+
 The silent 62-second film starts at the Chrysler Building and continues to Radio City Music Hall, 30 Rockefeller Plaza, the American Radiator Building, the New Yorker Hotel, 70 Pine Street and Brooklyn Central Library. It ends above the Empire State Building. Choose **Explore in 3D** during playback to visit the current stop.
+
+The interactive scenes and most shots in the film use Three.js. The close-ups of the Chrysler and American Radiator crowns were rendered in Unreal Engine 5.9. A separate finishing pass adds color grading, highlight glow and film grain.
 
 ## About the models
 
