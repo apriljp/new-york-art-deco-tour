@@ -26,7 +26,7 @@ The interactive scenes and most shots in the film use Three.js. The close-ups of
 
 ## About the models
 
-The landmarks are individual 3D interpretations based on architectural records and photographs. Some dimensions, ornamental details and less visible façades are estimated. NYC Open Data supplies street geometry and 9,352 surrounding building footprints. The viewer simplifies the skyline and adjusts nearby buildings to keep sight lines open. Traffic, people and storefronts are staged.
+The landmarks are individual 3D interpretations based on architectural records and photographs. Some dimensions, ornamental details and less visible façades are estimated. The surrounding city draws on 15,819 building footprints and 7,868 street-tree locations from NYC Open Data. The tree survey dates to 2015. The viewer simplifies the skyline and adjusts nearby buildings to keep sight lines open. Traffic, people, storefronts and the blocks immediately around each landmark are staged.
 
 [Landmark references and map credits](CREDITS.md) · [Third-party notices](LICENSES.txt)
 

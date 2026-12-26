@@ -35,7 +35,7 @@ The roof studies also draw on [New York City’s 2024 aerial imagery](https://ti
 
 ## Map and skyline
 
-The City of New York provides [borough boundaries](https://data.cityofnewyork.us/d/gthc-hcne), [street centerlines](https://data.cityofnewyork.us/d/inkn-q76z), [parks](https://data.cityofnewyork.us/d/enfh-gkve), [building footprints and roof heights](https://data.cityofnewyork.us/d/5zhs-2jue) and [PLUTO tax lots](https://data.cityofnewyork.us/d/64uk-42ks) through NYC Open Data. The tour simplifies these shapes and uses selected buildings for the skyline. Pin locations are approximate. [NYC Open Data terms](https://opendata.cityofnewyork.us/overview/#termsofuse)
+The City of New York provides [borough boundaries](https://data.cityofnewyork.us/d/gthc-hcne), [street centerlines](https://data.cityofnewyork.us/d/inkn-q76z), [parks](https://data.cityofnewyork.us/d/enfh-gkve), [building footprints and roof heights](https://data.cityofnewyork.us/d/5zhs-2jue), [2015 Street Tree Census](https://data.cityofnewyork.us/d/uvpi-gqnh) and [PLUTO tax lots](https://data.cityofnewyork.us/d/64uk-42ks) through NYC Open Data. The tour simplifies these shapes and uses selected buildings for the skyline. Tree locations outside the immediate block follow the 2015 inventory. Crown sizes and missing heights are estimated. Nearby plantings, storefront signs, driving routes and the heights of some foreground buildings are staged for the camera. Pin locations are approximate. [NYC Open Data terms](https://opendata.cityofnewyork.us/overview/#termsofuse)
 
 The map, navigation and Three.js street scenes build on the [Los Angeles](https://github.com/apriljp/los-angeles-art-deco-tour) and [Miami](https://github.com/apriljp/miami-art-deco-tour) Art Deco tours.
 
